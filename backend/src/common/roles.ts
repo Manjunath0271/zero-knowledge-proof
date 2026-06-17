@@ -1,0 +1,6 @@
+export enum Role {
+  SUPER_ADMIN = 'SUPER_ADMIN',
+  SECURITY_ADMIN = 'SECURITY_ADMIN',
+  AUDITOR = 'AUDITOR',
+  USER = 'USER',
+}

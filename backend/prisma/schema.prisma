@@ -1,0 +1,84 @@
+datasource db {
+  provider = "sqlite"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model User {
+  id        String   @id @default(uuid())
+  name      String
+  email     String   @unique
+  publicKey String   @map("public_key") // Hex-encoded public key point
+  role      String   @default("USER")   // SUPER_ADMIN, SECURITY_ADMIN, AUDITOR, USER
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  devices   Device[]
+  sessions  Session[]
+  proofs    Proof[]
+  auditLogs AuditLog[]
+
+  @@map("users")
+}
+
+model Device {
+  id                String   @id @default(uuid())
+  userId            String   @map("user_id")
+  deviceName        String   @map("device_name")
+  deviceFingerprint String   @unique @map("device_fingerprint")
+  lastLogin         DateTime @default(now()) @map("last_login")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("devices")
+}
+
+model Session {
+  id           String   @id @default(uuid())
+  userId       String   @map("user_id")
+  token        String   @unique
+  refreshToken String   @unique @map("refresh_token")
+  expiresAt    DateTime @map("expires_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("sessions")
+}
+
+model Proof {
+  id               String   @id @default(uuid())
+  userId           String   @map("user_id")
+  challenge        String
+  response         String
+  verificationTime Int      @map("verification_time") // Latency in ms
+  createdAt        DateTime @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("proofs")
+}
+
+model AuditLog {
+  id        String   @id @default(uuid())
+  userId    String?  @map("user_id")
+  action    String
+  status    String   // SUCCESS, FAILED
+  ipAddress String   @map("ip_address")
+  timestamp DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@map("audit_logs")
+}
+
+model SecurityEvent {
+  id        String   @id @default(uuid())
+  eventType String   @map("event_type") // REPLAY_ATTACK, BRUTE_FORCE, GEOGRAPHIC_ANOMALY, HIJACK_ATTEMPT
+  severity  String   // LOW, MEDIUM, HIGH, CRITICAL
+  details   String
+  createdAt DateTime @default(now()) @map("created_at")
+
+  @@map("security_events")
+}

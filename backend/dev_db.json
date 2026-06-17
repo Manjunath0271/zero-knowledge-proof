@@ -1,0 +1,291 @@
+{
+  "users": [
+    {
+      "id": "3d4b935b-3136-47d2-805a-c394f51bed6c",
+      "createdAt": "2026-06-14T18:53:56.803Z",
+      "updatedAt": "2026-06-14T18:57:13.043Z",
+      "timestamp": "2026-06-14T18:53:56.803Z",
+      "name": "testuser",
+      "email": "test@example.com",
+      "publicKey": "0361ef31154a9a3a52c5a3f0725e8cfaa8ece76101f4011bbb96c5651116c2d73d"
+    },
+    {
+      "id": "78c7f11d-452a-41ce-90d8-4cdba26ad527",
+      "createdAt": "2026-06-14T19:00:37.475Z",
+      "updatedAt": "2026-06-14T19:00:37.475Z",
+      "timestamp": "2026-06-14T19:00:37.475Z",
+      "name": "m",
+      "email": "test3@example.com",
+      "publicKey": "03ad920209be3a774279068c30d958f7c73230630b9fe22d679627ceaf0f29258f",
+      "role": "USER"
+    },
+    {
+      "id": "be927910-ed51-4700-bde9-ee9b2fb5309a",
+      "createdAt": "2026-06-17T18:05:31.422Z",
+      "updatedAt": "2026-06-17T18:05:31.422Z",
+      "timestamp": "2026-06-17T18:05:31.422Z",
+      "name": "Test User",
+      "email": "user123@example.com",
+      "publicKey": "03238ce4e5b054ba8d180e9bed3e79fe85b23d9d1ddfa84754d336545d34adeeea",
+      "role": "USER"
+    },
+    {
+      "id": "00ccb4f3-179b-4b19-a226-7deae78f6e0f",
+      "createdAt": "2026-06-17T18:09:42.576Z",
+      "updatedAt": "2026-06-17T18:09:42.576Z",
+      "timestamp": "2026-06-17T18:09:42.576Z",
+      "name": "User Test",
+      "email": "testuser123@example.com",
+      "publicKey": "039efdaa84654d94357aff34cbb80fc20de3fe9310e1f37224000f584f89f67e18",
+      "role": "USER"
+    }
+  ],
+  "devices": [
+    {
+      "id": "75b62582-3939-4aef-aef4-ff2e003feadc",
+      "createdAt": "2026-06-14T18:54:24.215Z",
+      "updatedAt": "2026-06-17T18:11:03.324Z",
+      "userId": "3d4b935b-3136-47d2-805a-c394f51bed6c",
+      "deviceName": "Chrome Browser",
+      "deviceFingerprint": "DFP-6961952d",
+      "lastLogin": "2026-06-17T18:11:03.324Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "aca864e1-59e3-4a64-8734-8f9cc533bd43",
+      "createdAt": "2026-06-14T19:00:50.639Z",
+      "updatedAt": "2026-06-14T19:00:50.639Z",
+      "timestamp": "2026-06-14T19:00:50.639Z",
+      "userId": "78c7f11d-452a-41ce-90d8-4cdba26ad527",
+      "token": "fc9b50a51d3d73ec5f85eabbd35870ecd0b5b0a0608758dafc311cf40ca7b7e9",
+      "refreshToken": "42ea2847f6a7730b24749ec9c797a27f3492f51017ac513bf9b8a048bb4afaf2e1a4e3a95b5f632e",
+      "expiresAt": "2026-06-21T19:00:50.639Z"
+    },
+    {
+      "id": "eaf5e475-03ec-438d-9458-68c5337bf893",
+      "createdAt": "2026-06-17T18:05:59.576Z",
+      "updatedAt": "2026-06-17T18:05:59.576Z",
+      "timestamp": "2026-06-17T18:05:59.576Z",
+      "userId": "be927910-ed51-4700-bde9-ee9b2fb5309a",
+      "token": "4c8eeb054205ba9e9e92860ae09d2ec280b0064e6488ab1747e318d67f4ffb4b",
+      "refreshToken": "1dbc5b27e9118fe514c3abe80b53edb3efe36a15fa5d7b05fdeb188caec3dd28541eb7f9a407c593",
+      "expiresAt": "2026-06-24T18:05:59.576Z"
+    },
+    {
+      "id": "b347ef27-1f3d-4e97-aae9-f1d045401e98",
+      "createdAt": "2026-06-17T18:07:12.758Z",
+      "updatedAt": "2026-06-17T18:07:12.758Z",
+      "timestamp": "2026-06-17T18:07:12.758Z",
+      "userId": "be927910-ed51-4700-bde9-ee9b2fb5309a",
+      "token": "747a17971914a9fd92221bc8812e982e3aa577cfea714ef9e34ba9243808d1f6",
+      "refreshToken": "83517f16b5eb7360d6065c20ed1243704b612c443913cd4cc5fde70a0f3328105c32658e705db67a",
+      "expiresAt": "2026-06-24T18:07:12.758Z"
+    },
+    {
+      "id": "50167fa0-e53d-4465-aa12-03e73b711307",
+      "createdAt": "2026-06-17T18:10:08.938Z",
+      "updatedAt": "2026-06-17T18:10:08.938Z",
+      "timestamp": "2026-06-17T18:10:08.938Z",
+      "userId": "00ccb4f3-179b-4b19-a226-7deae78f6e0f",
+      "token": "72455950133eaf407fd3ae0abd6a7cde21258d8480abbd3cf2814c8bcd3e4e61",
+      "refreshToken": "6330433ad6c42a0d7179c4f5b5dc74055821388819efa3d0b1dcd8f1eeba246526ecf94809f47b64",
+      "expiresAt": "2026-06-24T18:10:08.937Z"
+    },
+    {
+      "id": "b07ddeec-6959-49d7-8bba-b33f0c86ec01",
+      "createdAt": "2026-06-17T18:11:03.328Z",
+      "updatedAt": "2026-06-17T18:11:03.328Z",
+      "timestamp": "2026-06-17T18:11:03.328Z",
+      "userId": "00ccb4f3-179b-4b19-a226-7deae78f6e0f",
+      "token": "10d199c2433644293ad153dd8ed8eca1378c8bab44604806a6cab3868ee80cf3",
+      "refreshToken": "643d7daaaf285ba0a3de9a98d4b661eaee9e388b8080eb0ece2f34afa97df9baf2372d0aa9134a4e",
+      "expiresAt": "2026-06-24T18:11:03.328Z"
+    }
+  ],
+  "proofs": [
+    {
+      "id": "2eb04980-d93e-4de2-af7c-1d4d920fbf7a",
+      "createdAt": "2026-06-14T18:54:24.212Z",
+      "updatedAt": "2026-06-14T18:54:24.212Z",
+      "timestamp": "2026-06-14T18:54:24.212Z",
+      "userId": "3d4b935b-3136-47d2-805a-c394f51bed6c",
+      "challenge": "e3ea29b39b07d9c9c3ba3275bbc9f7eb88ed7c7133aa214c7c2e8c47fb99105a",
+      "response": "5cb162262db456e83ce05c4d614ebd9f762a118f0f7c876bcaa1b4a1215996bc",
+      "verificationTime": 113
+    },
+    {
+      "id": "eb4fabb5-bc59-46b7-8466-ead30dcc850b",
+      "createdAt": "2026-06-14T18:56:16.579Z",
+      "updatedAt": "2026-06-14T18:56:16.579Z",
+      "timestamp": "2026-06-14T18:56:16.579Z",
+      "userId": "3d4b935b-3136-47d2-805a-c394f51bed6c",
+      "challenge": "0c94285756afcdeb8a608ae0b9330a83be0aad26b8c104edc1155a651e9cad5e",
+      "response": "e3293edfebc0d1f462adea4020ed435156810b84d368707d1050588394e47e73",
+      "verificationTime": 7
+    },
+    {
+      "id": "c0689bf2-4a14-49d1-a71c-caad989dcf7b",
+      "createdAt": "2026-06-14T19:00:50.631Z",
+      "updatedAt": "2026-06-14T19:00:50.631Z",
+      "timestamp": "2026-06-14T19:00:50.631Z",
+      "userId": "78c7f11d-452a-41ce-90d8-4cdba26ad527",
+      "challenge": "ef857c8c7c522a106b8889973c818ca9497fd1f6e7bb0091be6a628db620377d",
+      "response": "fab7b217be1373360ffef4e97435ea16be1dbd1b81b00945ecef07936a392ec1",
+      "verificationTime": 65
+    },
+    {
+      "id": "b03d3757-72b9-465e-844f-87928a3c974a",
+      "createdAt": "2026-06-17T18:05:59.559Z",
+      "updatedAt": "2026-06-17T18:05:59.559Z",
+      "timestamp": "2026-06-17T18:05:59.559Z",
+      "userId": "be927910-ed51-4700-bde9-ee9b2fb5309a",
+      "challenge": "c6350b097f24973432b6b823a542150cf5a72de8b3b2e3e071a6c216809438b9",
+      "response": "f6d931f64a0c0783a77cdf3c8374c016367581d120ef2cc935f67d83102b0a68",
+      "verificationTime": 135
+    },
+    {
+      "id": "39dd0807-2d36-4731-af1c-956ffd1873a8",
+      "createdAt": "2026-06-17T18:07:12.752Z",
+      "updatedAt": "2026-06-17T18:07:12.752Z",
+      "timestamp": "2026-06-17T18:07:12.752Z",
+      "userId": "be927910-ed51-4700-bde9-ee9b2fb5309a",
+      "challenge": "2bd8701bacf4c2c9dc91cf9ccd9d43b66ce0346a1f22a08ce002c05f464c4e2c",
+      "response": "8fe403ef42aec3d80a2dd6f6349f09a7b9f49c6a1475f3b87d29348a0ac88cb8",
+      "verificationTime": 16
+    },
+    {
+      "id": "c91ec9df-df28-4df1-b626-f333bf779bdf",
+      "createdAt": "2026-06-17T18:10:08.926Z",
+      "updatedAt": "2026-06-17T18:10:08.926Z",
+      "timestamp": "2026-06-17T18:10:08.926Z",
+      "userId": "00ccb4f3-179b-4b19-a226-7deae78f6e0f",
+      "challenge": "a9d0926464454dd83d3ce4b43add4467d52f22f8b6e2cebd2a7318bed1d0499a",
+      "response": "2249535280c10c291db1624dd522ab34c982884f6b36502553a361b1619c6768",
+      "verificationTime": 26
+    },
+    {
+      "id": "bdb4ee28-011e-4cb2-ab32-d1d062d46d63",
+      "createdAt": "2026-06-17T18:11:03.320Z",
+      "updatedAt": "2026-06-17T18:11:03.320Z",
+      "timestamp": "2026-06-17T18:11:03.320Z",
+      "userId": "00ccb4f3-179b-4b19-a226-7deae78f6e0f",
+      "challenge": "bbe863bd842610adacf944380ac018d8b9f81a723c80765bf59171b3c0bf617f",
+      "response": "0deba11a525656c89ede19ac963f5dc60bb246c5dc2ed1cdfe7fcf433a6ab035",
+      "verificationTime": 21
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "727b03da-7994-459a-b5b2-331a3abda477",
+      "createdAt": "2026-06-14T18:53:56.806Z",
+      "updatedAt": "2026-06-14T18:53:56.806Z",
+      "timestamp": "2026-06-14T18:53:56.806Z",
+      "userId": "3d4b935b-3136-47d2-805a-c394f51bed6c",
+      "action": "USER_REGISTRATION",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "d21cb263-0ac6-4571-8c73-14d5074e14b1",
+      "createdAt": "2026-06-14T18:54:24.223Z",
+      "updatedAt": "2026-06-14T18:54:24.223Z",
+      "timestamp": "2026-06-14T18:54:24.223Z",
+      "userId": "3d4b935b-3136-47d2-805a-c394f51bed6c",
+      "action": "USER_LOGIN",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "d8fafe60-ab85-4a00-a6e3-99c3c872a847",
+      "createdAt": "2026-06-14T18:56:16.583Z",
+      "updatedAt": "2026-06-14T18:56:16.583Z",
+      "timestamp": "2026-06-14T18:56:16.583Z",
+      "userId": "3d4b935b-3136-47d2-805a-c394f51bed6c",
+      "action": "USER_LOGIN",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "ece87359-5cd7-49bc-ae05-fc040d2f14c2",
+      "createdAt": "2026-06-14T19:00:37.477Z",
+      "updatedAt": "2026-06-14T19:00:37.477Z",
+      "timestamp": "2026-06-14T19:00:37.477Z",
+      "userId": "78c7f11d-452a-41ce-90d8-4cdba26ad527",
+      "action": "USER_REGISTRATION",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "c91e2ba0-8076-48f5-82c3-184801ee5cce",
+      "createdAt": "2026-06-14T19:00:50.640Z",
+      "updatedAt": "2026-06-14T19:00:50.640Z",
+      "timestamp": "2026-06-14T19:00:50.640Z",
+      "userId": "78c7f11d-452a-41ce-90d8-4cdba26ad527",
+      "action": "USER_LOGIN",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "6e468041-d3e3-4bb5-aac8-a73f1ac9651b",
+      "createdAt": "2026-06-17T18:05:31.426Z",
+      "updatedAt": "2026-06-17T18:05:31.426Z",
+      "timestamp": "2026-06-17T18:05:31.426Z",
+      "userId": "be927910-ed51-4700-bde9-ee9b2fb5309a",
+      "action": "USER_REGISTRATION",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "9145fabb-0df7-42a9-b95b-ae74a6b1cbb1",
+      "createdAt": "2026-06-17T18:05:59.578Z",
+      "updatedAt": "2026-06-17T18:05:59.578Z",
+      "timestamp": "2026-06-17T18:05:59.578Z",
+      "userId": "be927910-ed51-4700-bde9-ee9b2fb5309a",
+      "action": "USER_LOGIN",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "8dafdb82-ed7b-4a86-a594-7ad70c614303",
+      "createdAt": "2026-06-17T18:07:12.761Z",
+      "updatedAt": "2026-06-17T18:07:12.761Z",
+      "timestamp": "2026-06-17T18:07:12.761Z",
+      "userId": "be927910-ed51-4700-bde9-ee9b2fb5309a",
+      "action": "USER_LOGIN",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "61cd6404-4d5b-4d97-9a4a-1fd3b11d3c63",
+      "createdAt": "2026-06-17T18:09:42.580Z",
+      "updatedAt": "2026-06-17T18:09:42.580Z",
+      "timestamp": "2026-06-17T18:09:42.580Z",
+      "userId": "00ccb4f3-179b-4b19-a226-7deae78f6e0f",
+      "action": "USER_REGISTRATION",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "865c6dec-2aee-4649-9725-f890e9ae24a3",
+      "createdAt": "2026-06-17T18:10:08.942Z",
+      "updatedAt": "2026-06-17T18:10:08.942Z",
+      "timestamp": "2026-06-17T18:10:08.942Z",
+      "userId": "00ccb4f3-179b-4b19-a226-7deae78f6e0f",
+      "action": "USER_LOGIN",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    },
+    {
+      "id": "b4737029-aa62-40c0-8015-4c2e1ad257cb",
+      "createdAt": "2026-06-17T18:11:03.329Z",
+      "updatedAt": "2026-06-17T18:11:03.329Z",
+      "timestamp": "2026-06-17T18:11:03.329Z",
+      "userId": "00ccb4f3-179b-4b19-a226-7deae78f6e0f",
+      "action": "USER_LOGIN",
+      "status": "SUCCESS",
+      "ipAddress": "::1"
+    }
+  ],
+  "securityEvents": []
+}
