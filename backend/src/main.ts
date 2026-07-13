@@ -7,7 +7,7 @@ async function bootstrap() {
 
   // Enable CORS for frontend requests
   app.enableCors({
-    origin: '*', // In production, replace with specific origins
+    origin: true, // true reflects the request origin, allowing credentials to work
     methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
     credentials: true,
   });

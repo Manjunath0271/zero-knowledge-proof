@@ -37,6 +37,24 @@ Traditional databases store password hashes, making them targets for database le
 
 ---
 
+## 🎨 Pedagogical Elliptic Curve Visualization
+
+To bridge the gap between abstract mathematical formulas and intuitive engineering comprehension, the frontend includes a custom **Elliptic Curve Cryptography (ECC) Visualizer** ([EccVisualizer.tsx](file:///c:/mzkp/frontend/src/components/EccVisualizer.tsx)).
+
+### Geometric Group Law Demonstration
+The visualizer plots the Weierstrass elliptic curve $y^2 = x^3 - 4x + 8$ over the real field $\mathbb{R}$. It animates the geometric construction of **point addition**:
+1. **Operand Plotting:** It highlights two points, $P$ (symbolizing the Private Key Base) and $Q$ (symbolizing the Ephemeral Nonce commitment) on the curve.
+2. **Secant Intersect:** It draws the straight secant line passing through $P$ and $Q$.
+3. **Third Point Intersection:** It shows the intersection of this line with the curve at point $R'$ (third intersection).
+4. **Reflection (Negation):** It reflects $R'$ vertically across the X-axis (negating the y-coordinate) to yield the final point $R = P + Q$.
+
+### Pedagogical Value
+While actual zero-knowledge proof protocols are calculated over finite fields ($\mathbb{F}_p$) where points appear scattered and non-intuitive, visualizing the same group operations over the continuous field $\mathbb{R}$ allows researchers and students to build an intuitive mental model of:
+- **Asymmetric Relations:** Why knowing the result point $R$ and the generator point $P$ makes it computationally hard to reverse-engineer the scalar multiplier (Discrete Logarithm Problem).
+- **Group Structure:** Commutativity ($P + Q = Q + P$) and the algebraic consistency of elliptic curve math.
+
+---
+
 ## 🛠 Technology Stack
 
 ### Frontend

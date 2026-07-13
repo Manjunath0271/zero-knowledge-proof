@@ -1,0 +1,4 @@
+Operation,Mean_ms,Median_ms,StdDev_ms,Min_ms,Max_ms,PayloadSize_bytes
+KeyPairGen,6.5853,0.9426,17.8163,0.5747,57.2826,0
+ProofGen,0.8856,0.8277,0.3003,0.5534,1.5978,302
+ProofVer,10.1860,7.0907,7.1542,4.5012,26.9636,302

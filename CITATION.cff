@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Antigravity"
+    given-names: "AI"
+    affiliation: "Google DeepMind"
+title: "ZKAuth: A Research-Grade Zero-Knowledge Passwordless Authentication Platform"
+version: "1.0.0"
+date-released: "2026-07-13"
+license: "MIT"
+repository-code: "https://github.com/example/zkauth"
+abstract: >-
+  ZKAuth is an end-to-end prototype implementing a zero-knowledge passwordless identity
+  validation system. It utilizes the Schnorr Non-Interactive Zero-Knowledge Proof (NIZKP)
+  protocol over the secp256k1 elliptic curve, using the Fiat-Shamir heuristic to prevent
+  the transmission or storage of credentials.
+keywords:
+  - zero-knowledge-proofs
+  - cryptography
+  - schnorr-protocol
+  - fiat-shamir
+  - elliptic-curves
+  - passwordless-authentication
